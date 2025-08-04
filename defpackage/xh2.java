@@ -1,0 +1,29 @@
+package defpackage;
+
+/* loaded from: classes2.dex */
+public final class xh2 implements rj5 {
+    public final /* synthetic */ int a;
+    public final /* synthetic */ rj5 b;
+    public final /* synthetic */ di2 c;
+
+    public /* synthetic */ xh2(rj5 rj5Var, di2 di2Var, int i) {
+        this.a = i;
+        this.b = rj5Var;
+        this.c = di2Var;
+    }
+
+    /* JADX WARN: Removed duplicated region for block: B:46:0x00d7  */
+    /* JADX WARN: Removed duplicated region for block: B:9:0x0018  */
+    @Override // defpackage.rj5
+    /*
+        Code decompiled incorrectly, please refer to instructions dump.
+        To view partially-correct code enable 'Show inconsistent code' option in preferences
+    */
+    public final java.lang.Object a(java.lang.Object r14, kotlin.coroutines.Continuation r15) {
+        /*
+            Method dump skipped, instructions count: 488
+            To view this dump change 'Code comments level' option to 'DEBUG'
+        */
+        throw new UnsupportedOperationException("Method not decompiled: defpackage.xh2.a(java.lang.Object, kotlin.coroutines.Continuation):java.lang.Object");
+    }
+}
